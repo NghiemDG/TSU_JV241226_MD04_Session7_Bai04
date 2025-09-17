@@ -9,5 +9,7 @@
 </h1>
 <br/>
 <a href="/categories">Hiển thị danh sách danh mục</a>
+<br>
+<a href="/products">Hiển thị danh sách sản phẩm</a>
 </body>
 </html>
