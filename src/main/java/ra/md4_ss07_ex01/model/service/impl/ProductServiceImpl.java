@@ -28,4 +28,19 @@ public class ProductServiceImpl implements ProductService {
     public List<Product> findByName(String name) {
         return productRepo.findByName(name);
     }
+
+    @Override
+    public void deleteById(int id) {
+        productRepo.delete(id);
+    }
+
+    @Override
+    public void update(Product product) {
+        productRepo.update(product);
+    }
+
+    @Override
+    public Product findById(int id) {
+        return productRepo.findById(id);
+    }
 }

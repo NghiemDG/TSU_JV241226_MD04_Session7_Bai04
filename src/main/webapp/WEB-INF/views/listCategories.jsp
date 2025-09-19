@@ -21,6 +21,8 @@
     <div class="header">
         <h1>Quản Lý Danh Mục</h1>
     </div>
+    <a href="/products">Hiển thị danh sách sản phẩm</a>
+    <br>
 
     <!-- Toolbar -->
     <div class="toolbar">

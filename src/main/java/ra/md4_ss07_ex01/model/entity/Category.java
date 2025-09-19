@@ -26,6 +26,6 @@ public class Category {
     private String description;
     @Column(nullable = false)
     private Boolean status;
-    @OneToMany(mappedBy = "category")
+    @OneToMany(mappedBy = "category", cascade = CascadeType.ALL)
     List<Product> products;
 }

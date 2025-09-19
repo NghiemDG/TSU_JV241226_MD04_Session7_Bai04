@@ -47,4 +47,41 @@ public class ProductRepoImpl implements ProductRepository {
         session.close();
         return products;
     }
+
+    @Override
+    public void update(Product product) {
+        Session session = sessionFactory.openSession();
+        Transaction transaction = session.beginTransaction();
+        try {
+            session.update(product);
+            transaction.commit();
+        } catch (Exception e) {
+            transaction.rollback();
+        } finally {
+            session.close();
+        }
+    }
+
+    @Override
+    public Product findById(int id) {
+        Session session = sessionFactory.openSession();
+        Product product = session.get(Product.class, id);
+        session.close();
+        return product;
+    }
+
+    @Override
+    public void delete(int id) {
+        Session session = sessionFactory.openSession();
+        Transaction transaction = session.beginTransaction();
+        try {
+            Product product = session.get(Product.class, id);
+            session.delete(product);
+            transaction.commit();
+        } catch (Exception e) {
+            transaction.rollback();
+        }  finally {
+            session.close();
+        }
+    }
 }

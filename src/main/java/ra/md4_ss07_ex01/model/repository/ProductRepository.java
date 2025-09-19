@@ -10,4 +10,7 @@ public interface ProductRepository {
     List<Product> findAll();
     void save(Product product);
     List<Product> findByName(String name);
+    void update(Product product);
+    Product findById(int id);
+    void delete(int id);
 }

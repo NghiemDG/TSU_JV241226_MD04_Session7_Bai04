@@ -47,10 +47,10 @@
 
         <div class="form-group">
             <label for="cateId">Danh mục:</label>
-            <select id="cateId" name="cateId">
+            <select id="cateId" name="category.cateId">
                 <option value="">Chọn danh mục</option>
                 <c:forEach items="${categories}" var="c">
-                    <option value="${c.cateId}">${c.cateId}</option>
+                    <option value="${c.cateId}">${c.cateName}</option>
                 </c:forEach>
 
             </select>

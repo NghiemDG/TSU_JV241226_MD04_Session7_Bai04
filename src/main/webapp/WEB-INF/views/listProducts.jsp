@@ -17,6 +17,8 @@
 </head>
 <body>
 <div class="container">
+    <a href="/categories">Hiển thị danh sách danh mục</a>
+    <br>
     <h1>Danh sách sản phẩm</h1>
     <a href="/products/add" class="subtitle">Thêm mới sản phẩm</a>
 
@@ -40,8 +42,8 @@
                 <td class="price">${p.price} đ</td>
                 <td class="center">${p.category.cateId}</td>
                 <td>
-                    <a href="#" class="action-link">Sửa</a> |
-                    <a href="#" class="action-link">Xóa</a>
+                    <a href="/products/edit/${p.productId}" class="action-link">Sửa</a> |
+                    <a href="/products/delete/${p.productId}" onclick="return confirm('Bạn có chắc muốn xóa sản phẩm ${p.productName} không?')" class="action-link">Xóa</a>
                 </td>
             </tr>
         </c:forEach>
